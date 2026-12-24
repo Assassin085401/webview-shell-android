@@ -43,6 +43,7 @@ import java.net.URLEncoder;
  * 内嵌浏览器：用系统 WebView 真内核渲染，独立页面、有自己的地址栏，可登录外部站点。
  *
  * 版权所有 (c) 2026 Assassin085401
+ * GitHub: https://github.com/Assassin085401
  * 协议:   GPL-3.0-or-later
  */
 public class BrowserActivity extends Activity {

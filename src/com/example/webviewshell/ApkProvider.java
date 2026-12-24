@@ -12,6 +12,10 @@ import java.io.FileNotFoundException;
 /**
  * 极简 FileProvider：把下载到私有目录的升级包以 content:// 暴露给系统安装器。
  * 用手写 Provider 而不是 androidx.core.content.FileProvider，是为了不需要额外依赖。
+ *
+ * 版权所有 (c) 2026 Assassin085401
+ * GitHub: https://github.com/Assassin085401
+ * 协议:   GPL-3.0-or-later
  */
 public class ApkProvider extends ContentProvider {
 
@@ -36,7 +40,7 @@ public class ApkProvider extends ContentProvider {
     }
 
     @Override
-    public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs) {
+    public Cursor query(Uri uri, String[] projection, String selection, String[] selectionArgs, String sortOrder) {
         return null;
     }
 
@@ -51,7 +55,7 @@ public class ApkProvider extends ContentProvider {
     }
 
     @Override
-    public int update(Uri uri, ContentValues values, String[] selectionArgs) {
+    public int update(Uri uri, ContentValues values, String selection, String[] selectionArgs) {
         return 0;
     }
 }
